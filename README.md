@@ -1,41 +1,42 @@
-# 免费 AI 与公益中转站｜2026-12-21
+# 免费 AI 与公益中转站｜2026-12-22
 
-> 调研日期：2026-12-21（Asia/Shanghai）
+> 调研日期：2026-12-22（Asia/Shanghai）
 >
-> 今日按要求优先公益 / 半公益；只列 10 个，不再重复列官方免费 API。昨日的 10 个入口保留在 [2026-12-20 存档](archive/2026-12-20/README.md)。
+> 今日仍只列 10 个，优先公益 / 半公益；其中 9 个此前未进入主榜，另复核老牌 AgentRouter。昨日报告在 [2026-12-21 存档](archive/2026-12-21/README.md)，更早在 [2026-12-20 存档](archive/2026-12-20/README.md)。
 >
 > 只读取公开页面和公开配置；未注册、未登录、未充值、未调用模型。链接全部去掉返利参数，不含 API Key 或邀请码。
 
-## 公益 / 签到型（7 个）
+## 签到 / 积分 / 免费组（6 个）
 
-| # | 入口 | 目录 / 公开规则（二手或站方自述） | 本次公开核验 / 门槛 |
+| # | 入口 | 目录 / 站方规则（二手或自述） | 本次公开核验 / 门槛 |
 | ---: | --- | --- | --- |
-| 1 | [VSLLM（维云模型开放平台）](https://vsllm.cc/) | 目录称每日签到 / 任务领额度，覆盖 Claude、GPT、Gemini、DeepSeek、Qwen、GLM、Kimi 等 69+ 模型。 | 首页、`/api/status` 均 200；`checkin_enabled=true`、GitHub OAuth 开启。官方 12-21 公告称旧节点 `api.vsllm.cc/v1` 有 524，临时入口为 `https://vsllm.cc/v1`。签到额度数值未公开。 |
-| 2 | [COCO API](https://api.cocoapi.top/) | 目录称注册送 ¥0.5、每日签到领额度，375 个模型，覆盖 Claude / GPT / Gemini / DeepSeek / Grok / Kimi 等。 | 首页、`/api/status` 均 200；`checkin_enabled=true`、GitHub OAuth 开启。站内公告有 GPT 自营号池和反滥用规则。 |
-| 3 | [无限可能 API](https://api.wuxiankeneng.top/) | 目录称注册送 0.5 站内刀、每日签到 0.5 站内刀；支持 GPT-6.3-Astra / Codex / DSH，文本组默认 0.12x。 | 首页、公开设置 200。公开设置显示开放注册、邮箱验证开启、无邀请码、仅接受 `@qq.com`；公开设置里没有签到开关，签到额度未实测。 |
-| 4 | [Redapi（红联 API）](https://redapi.vip/) | 目录称进 QQ 群绑定注册邮箱后领 50 站内刀订阅额度 + 0.5 站内刀通用余额；群内可 `/签到`，无需邀请码。 | 首页、公开设置 200；邮箱验证开启；邮箱白名单为 QQ / 163 / 126 / Gmail；公开设置中的服务条款正文为空，条款和运营主体不透明。 |
-| 5 | [KEY RUO](https://www.keyruo.com/) | 目录称去 Telegram 群机器人领 100 积分兑换码；每日签到 +100 积分，连签满 3 天起每次 +300；无需注册邀请码。 | 首页、公开设置 200；公开设置显示注册、邮箱验证、LinuxDO OAuth 可用，邀请码关闭；服务条款正文为空。 |
-| 6 | [OmniAI](https://sub.omniai.cc/) | 目录称 GPT-6 系列免费公益站；注册需要 Telegram 机器人发放的邀请码。不同目录对注册赠额和签到金额说法冲突。 | 首页、公开设置 200；配置显示注册开启、`invitation_code_enabled=true`、邮箱验证关闭；服务条款正文为空，未登录确认过额度和签到。 |
-| 7 | [RawChat 公益站](https://new.sharedchat.cc/list/) | 目录称每日 $50 额度池、0 点自动重置，不用签到、不用充值，专供 Codex；邮箱注册。 | 首页、前端配置接口 200；公开配置的站点名为“RawChat公益站”，类型为 `codex`，`isAuthCodex=true`。每日额度池数字仅见目录。 |
+| 1 | [AgentRouter（老牌复核）](https://agentrouter.org/) | 目录称注册约 $100、每日签到 $25；需 GitHub / LinuxDo 登录，部分目录对账号年限要求说法冲突。 | 首页、`/api/status`、官方备用域 200。官方公告仍称只支持编程客户端、Claude / GPT 分批限量，并禁止批量注册、自动刷量、转售共享和虚假邀请。 |
+| 2 | [FlushAPI](https://flushapi.fun/) | 目录称注册送 $15、支持 GitHub OAuth，16 个模型与价格公开。 | 首页、`/api/status`、`/api/pricing` 均 200；`checkin_enabled=true`、`github_oauth=true`，密码注册关闭。赠额和签到金额未实测。 |
+| 3 | [KKtoken AI](https://kktoken.cc/) | 目录称注册送 $75、每日签到 $20，按输入/输出各 $1 / 百万 tokens 计价；Anthropic 和 OpenAI 双协议。 | 首页、`/api/status` 200；`checkin_enabled=true`、`github_oauth=true`、密码注册关闭。未登录确认额度。 |
+| 4 | [CheapCodex](https://api.cheapcodex.online/) | 目录称通过邀请链接注册送 $20、每日签到 $20，支持 OpenAI / Anthropic / Codex 三种协议。 | 首页、公开设置 200；公开设置显示开放注册、邮箱验证、邀请码字段关闭，邮箱仅接受 QQ / Gmail；服务条款正文为空。每日签到金额只见于目录。 |
+| 5 | [NOFX](https://nofxone.com/zh-CN) | 官方页面称签到、做 APP 体验任务可领 API 积分；目录称每日签到 +5 积分、Discord +5、邀请 +5、发 X 过审 +20；无需密码、无需绑卡。 | 旧域名 `nofx.one/zh-CN` 跳转到 `nofxone.com/zh-CN`，页面 200 并显示“签到、完成 APP 体验任务”说明；具体积分数字未登录复核。 |
+| 6 | [Penguin Go](https://go.penguin.ooo/) | 目录称注册送 ¥10 通用 + ¥40 Gemini 专用额度（合计 ¥50），每日签到 ¥100；默认走 PenguinHarness，OpenAI / Anthropic 直连协议需 VIP 或申请。 | 首页、`/api/health` 12-22 均 200（12-21 首页曾出现 503）；只有单一 GitHub 目录来源，额度未实测。 |
 
-## 半公益 / 混合 / 待核验（3 个）
+## 注册赠额 / 免费组 / 官方试用（4 个）
 
-| # | 入口 | 目录 / 公开规则（二手或站方自述） | 本次公开核验 / 门槛 |
+| # | 入口 | 目录 / 站方规则（二手或自述） | 本次公开核验 / 门槛 |
 | ---: | --- | --- | --- |
-| 8 | [Prime Relay](https://www.primerelay.online/) | 目录称注册首日送 $20、后续支持每日签到，需加 QQ 群；提供 Claude / GPT / DeepSeek / Grok / Gemini 等 OpenAI 兼容模型。 | 首页、公开设置 200：开放注册、邮箱验证开启、仅接受 QQ 邮箱、邀请码关闭；服务条款正文为空。签到金额未公开。 |
-| 9 | [万家灯火](https://wjapi.vip/) | 目录称进群绑定后赠 50 站内刀 GPT 订阅（1 个月）+ ¥2 通用体验额度；**充值 ¥10 后才可每日签到**，随机领 ¥0.1–1。 | 首页、公开设置 200；注册和邮箱验证开启，邮箱白名单为 QQ / 126 / Gmail，邀请码关闭。属于需要先消费才能签到的半公益站。 |
-| 10 | [YisamaAPI](https://api.yisama.asia/) | 目录和站点说明：注册约 $1 试用；每日签到；免费模型共享每天全站 1000 万 Token，先到先得，可能提前耗尽。 | 首页、`/api/status` 200；`checkin_enabled=true`、`password_register_enabled=false`、GitHub OAuth 开启。没有公开可读的服务条款，运营主体和数据处理方式不透明。 |
+| 7 | [Matrix](https://matrix.mzsjai.com/) | 目录称邀请注册送 600 积分，个人实名再送 2000 积分；统一 API 网关 + 开源应用商店，无每日签到。 | 首页、`/api/health` 200；积分数字来自目录，未注册或实名实测。 |
+| 8 | [Claude Agent](https://claudeagent.com.cn/) | 目录称限时“福利组”可体验 DeepSeek、GLM、MiniMax 的 Flash 模型；Claude 官转按量计费。 | 首页、`/api/status` 200；`checkin_enabled=false`、开放注册。免费组模型和期限以站内公告为准。 |
+| 9 | [Codex Relay](https://codex-relay.codes/) | 目录称注册可获得 $10 API 额度；无每日签到。 | 首页、`/api/status` 200；`checkin_enabled=false`、开放注册、LinuxDO OAuth（等级 1）可用、邮箱验证关闭。公开设置显示隐私政策和用户协议开关均关闭。 |
+| 10 | [蚂蚁数科 MaaS（DTMaaS）](https://maas.antdigital.com/) | 官方公开规格：Token Plan for Agent 免费版为 ¥0 / 月，含 1,000 积分；不是签到型公益站。 | 首页、`https://maas.antdigital.com/api/v1/agent-credit/specs` 200，返回 Free 计划 1,000 积分、¥0。模型调用仍需登录后创建对应 API Key，未实测。 |
 
 ## 今日变化 / 排除项
 
-- **12ZX 规则变严**：昨日主榜中的 12ZX 今日公开目录改述为“限编程用途公益中转”，只保留 OpenAI Responses 协议（`/v1/responses`），并标注“全站默认收集调用数据”；兑换到公益站的代币 24 小时后过期。今日不再列入 10 个，昨日存档仍有其旧说明，使用前请以新规则为准。
-- **快跑AI 已无签到开关**：`https://kuaipao.ai/api/status` 在 12-21 返回 `checkin_enabled=false`；只按旧目录把它当“每日签到”站会误判。
-- **今日论坛新线索未全部收录**：`turborouter.net` 被多帖称为可签到的限时公益站，但直连返回 Cloudflare 403；`Maxdle` 的公开条款明确不向中国大陆用户提供服务；`Penguin Go` 公开健康检查先 200、随后 503。三者均未进入今日 10 个。
-- **隐私红线仍在**：OpenMinds、Jarvis 的公开服务协议仍允许将提示词、上下文、代码和模型输出用于训练、对外销售和再许可，且不另付报酬；不要把它们当普通公益站。
+- **今日论坛的新公益线索大多暂时不可用**：Hollow API（`kz.ci`）已跳转到 `freedns.my/abuse.php`；羊驼公益（`yt8.top`）、`apichatgpt.org`、`huarun.online` 本次 TLS 连接失败；`taoye11.cn` 连接被中止。均未进入今日 10 个。
+- **纯付费站点不收录**：12-22 新增的川行 PicklePort 被较审慎目录核实为纯商业预付费、无免费额度或免费模型，因此不列入公益清单。
+- **Penguin Go 恢复访问**：12-21 首页曾 503，12-22 首页和健康接口恢复 200；但规则仅单一目录来源，仍需自行核实到账和可用模型。
+- **ArtBloom 暂不列入**：首页能打开，但公开状态接口缺失、自动探活无结果；没有足够证据确认当前赠额。
+- **隐私红线仍在**：OpenMinds、Jarvis 的公开协议允许将提示词、上下文、代码和模型输出用于训练、对外销售和再许可，且不另付报酬；不要当普通公益站。
 - **共性风险**：第三方站的“站内刀 / 积分 / 额度”通常不是现金，可能与美元没有公开换算；随时会限流、改规则或关站。不要大额预付、不要用主邮箱和复用密码、不要批量注册 / 自动刷签到 / 邀请造假 / 转售或共享账号；提示词和代码会经过中转站及其上游。
 
 ## 来源与存档
 
-- 今日的公开接口核验、GitHub 提交版本、论坛帖和排除记录见 [SOURCES.md](SOURCES.md)。
-- 昨日 10 个入口（含 4 个官方免费 API）见 [2026-12-20 存档](archive/2026-12-20/README.md)。
+- 今日公开接口核验、GitHub 提交版本、论坛帖和排除记录见 [SOURCES.md](SOURCES.md)。
+- 昨日 10 个入口见 [2026-12-21 存档](archive/2026-12-21/README.md)；最初含官方免费 API 的版本见 [2026-12-20 存档](archive/2026-12-20/README.md)。
 - 今日没有注册、登录、充值或调用模型；额度数字主要来自第三方目录和社区帖子，不能视为到账或稳定性保证。HTTP 200 只表示本次读取时页面可访问。
